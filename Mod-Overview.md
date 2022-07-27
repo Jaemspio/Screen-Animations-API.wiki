@@ -18,4 +18,19 @@ ScreenAPI.PlayGiantbook("gfx/workshop/giant.png", "ShakeFire", Isaac.GetPlayer()
 ```
 
 ***
-#Achievements
+
+# Achievements
+Similar to giantbooks, you can play achievements with 'ScreenAPI.PlayAchievement', which has 2 possible uses:
+1. `ScreenAPI.PlayAchievement(id, duration)`
+* id - The id of the achievement to play.
+* duration (optional) - How many frames to play the achievement for. (90 by default)
+2. `ScreenAPI.PlayAchievement(gfx, duration)`
+* gfx - The root path to the .png file to be played.
+* duration (optional) - How many frames to play the achievement for. (90 by default)
+
+### Examples
+These are simple examples and are meant to be executed as part of a callback, not just floating around in your "main.lua" file.
+```
+ScreenAPI.PlayAchievement(AchievementType.ACHIEVEMENT_DEAD_GOD) --Plays the "Dead God" achievement
+ScreenAPI.PlayAchievement(Isaac.GetAchievementIdByName("Dead God")) --Alternate way of playing the "Dead God" achievement
+```
