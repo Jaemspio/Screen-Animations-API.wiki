@@ -1,4 +1,4 @@
-Because of the fact this mod takes a very direct approach to freezing the game, it has some issues with in-game timers. However, this mod provides 3 main functions to aid with mod compatibility:
+Because of the fact this mod takes a very direct approach to freezing the game, it has some issues with in-game timers. (and perhaps modded timers) However, this mod provides 3 main functions to aid with mod compatibility:
 1. `Game():IsPaused()`
 * This mod overwrites "Game():IsPaused()" to also return true while this mod is playing an animation.
 2. `ScreenAPI.IsPlaying()`
