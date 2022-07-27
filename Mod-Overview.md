@@ -1,7 +1,7 @@
 # Giantbooks
 You can simply play giantbooks with 'ScreenAPI.PlayGiantbook', which has 2 possible uses:
 1. `ScreenAPI.PlayGiantbook(id)`
-* id - The id of the giantbook to play.
+* id - The id of the giantbook to play. Enums can be found [here](https://github.com/Jaemspio/Screen-Animations-API/wiki/Enums#giantbooks).
 2. `ScreenAPI.PlayGiantbook(gfx, anim, player, config)`
 * gfx - The root path to the .png file to be played.
 * anim (optional) - The name of the animation to be played. ("appear" by default) Possible Values: "Appear", "Shake", "ShakeFire", and "Flip".
