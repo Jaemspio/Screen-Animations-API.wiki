@@ -63,7 +63,7 @@ I bet you're thinking, "So what if I want to play an animation that isn't a Gian
 * duration (optional) - Specify the number of frames it will last for, allowing you to either end the animation sooner, or keep the game paused for a bit after it ends. If not specified, it will simply end when the animation ends.
 
 ### Example
-This is a simple example and is should be executed as part of a callback, not just floating around in your "main.lua" file.
+This is a simple example and it should be executed as part of a callback, not just floating around in your "main.lua" file.
 ```
 ScreenAPI.PlayCustomAnimation("gfx/ui/myCoolAnimation.anm2") --Play "myCoolAnimation.anm2" while pausing the game until it finishes
 ```
