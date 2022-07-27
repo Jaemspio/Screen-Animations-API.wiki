@@ -21,7 +21,7 @@ ScreenAPI.PlayGiantbook("gfx/workshop/giant.png", "ShakeFire", Isaac.GetPlayer()
 # Achievements
 Similar to giantbooks, you can play achievements with 'ScreenAPI.PlayAchievement', which has 2 possible uses:
 1. `ScreenAPI.PlayAchievement(id, duration)`
-* id - The id of the achievement to play.
+* id - The id of the achievement to play. Enums can be found [here](https://github.com/Jaemspio/Screen-Animations-API/wiki/Enums#achievements).
 * duration (optional) - How many frames to play the achievement for. (90 by default)
 2. `ScreenAPI.PlayAchievement(gfx, duration)`
 * gfx - The root path to the .png file to be played.
@@ -39,8 +39,8 @@ ScreenAPI.PlayAchievement("gfx/workshop/achieve.png", 120) --Plays the "achieve.
 # Nightmares
 Have you ever wanted to play the end of stage nightmare animation in the middle of a level? No? Me neither! Well now you can!
 1. `ScreenAPI.PlayNightmare(id, canSkip)`
-* id - The id of the nightmare to play
-* canSkip (optional) - If set to true, the player can end the animation by press the space key (true by default)
+* id - The id of the nightmare to play. There are no enums for the nightmare animations because they don't have built-in names and I'm lazy.
+* canSkip (optional) - If set to true, the player can end the animation by press the space key. (true by default)
 2. `ScreenAPI.PlayNightmare(anm2, canSkip, frameCount)`
 * anm2 - The root path to the .anm2 file to be played during the nightmare.
 * canSkip (optional) - If set to true, the player can end the animation by press the space key. (true by default)
