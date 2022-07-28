@@ -8,7 +8,7 @@ Because of the fact this mod takes a very direct approach to freezing the game, 
 
 ***
 If you have some code that you don't want to run if an animation is playing, simply add `if ScreenAPI.IsPlaying() then return end` or `if Game():IsPaused() then return end` to the top of your code block. Example:
-```
+```lua
 --Prints "cheese" into the debug console every render frame as long as the game isn't paused.
 mod:AddCallback(ModCallbacks.MC_POST_RENDER, function()
   if Game:IsPaused() then return end
