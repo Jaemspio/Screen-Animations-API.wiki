@@ -1,5 +1,5 @@
 # Giantbooks
-```
+```lua
 GiantbookType = {
   GIANTBOOK_NECRONOMICON = 1,
   GIANTBOOK_MONSTER_MANUAL = 2,
@@ -50,7 +50,7 @@ GiantbookType = {
 
 ***
 # Achievements
-```
+```lua
 AchievementType = {
   ACHIEVEMENT_MAGDALENE = 1,
   ACHIEVEMENT_CAIN = 2,
