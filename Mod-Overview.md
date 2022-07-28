@@ -10,7 +10,7 @@ You can simply play giantbooks with 'ScreenAPI.PlayGiantbook', which has 2 possi
 
 ### Examples
 These are simple examples and are meant to be executed as part of a callback, not just floating around in your "main.lua" file.
-```
+```lua
 ScreenAPI.PlayGiantbook(GiantbookType.GIANTBOOK_NECRONOMICON) --Plays the Necronomicon giantbook
 ScreenAPI.PlayGiantbook(GiantbookType.GIANTBOOK_SLEEP) --Plays the sleep animation that happens when you touch a bed
 ScreenAPI.PlayGiantbook("gfx/workshop/giant.png") --Plays the "giant.png" file
@@ -29,7 +29,7 @@ Similar to giantbooks, you can play achievements with 'ScreenAPI.PlayAchievement
 
 ### Examples
 These are simple examples and are meant to be executed as part of a callback, not just floating around in your "main.lua" file.
-```
+```lua
 ScreenAPI.PlayAchievement(AchievementType.ACHIEVEMENT_DEAD_GOD) --Plays the "Dead God" achievement
 ScreenAPI.PlayAchievement(Isaac.GetAchievementIdByName("Dead God")) --Alternate way of playing the "Dead God" achievement
 ScreenAPI.PlayAchievement("gfx/workshop/achieve.png", 120) --Plays the "achieve.png" file for 120 frames
@@ -48,7 +48,7 @@ Have you ever wanted to play the end of stage nightmare animation in the middle 
 
 ### Examples
 These are simple examples and are meant to be executed as part of a callback, not just floating around in your "main.lua" file.
-```
+```lua
 ScreenAPI.PlayNightmare(1) --Plays the, "Isaac Suffocating in a Chest" nightmare
 ScreenAPI.PlayNightmare(5, false) --Plays the, "Isaac gets hit by a ball" nightmare, but the player can't skip it
 ScreenAPI.PlayNightmare("gfx/workshop/nightmare.anm2", true, 100) --Plays the "nightmare.anm2" file
@@ -64,6 +64,6 @@ I bet you're thinking, "So what if I want to play an animation that isn't a Gian
 
 ### Example
 This is a simple example and it should be executed as part of a callback, not just floating around in your "main.lua" file.
-```
+```lua
 ScreenAPI.PlayCustomAnimation("gfx/ui/myCoolAnimation.anm2") --Play "myCoolAnimation.anm2" while pausing the game until it finishes
 ```
