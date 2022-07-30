@@ -44,14 +44,13 @@ Have you ever wanted to play the end of stage nightmare animation in the middle 
 2. `ScreenAPI.PlayNightmare(anm2, canSkip, frameCount)`
 * anm2 - The root path to the .anm2 file to be played during the nightmare.
 * canSkip (optional) - If set to true, the player can end the animation by press the space key. (true by default)
-* frameCount (optional) - The total number of frames in the animation. If specified, the nightmare will end 15 frames before the animation finishes, making the ending much smoother. If not, it will simply end when the animation ends.
 
 ### Examples
 These are simple examples and are meant to be executed as part of a callback, not just floating around in your "main.lua" file.
 ```lua
 ScreenAPI.PlayNightmare(1) --Plays the, "Isaac Suffocating in a Chest" nightmare
 ScreenAPI.PlayNightmare(5, false) --Plays the, "Isaac gets hit by a ball" nightmare, but the player can't skip it
-ScreenAPI.PlayNightmare("gfx/workshop/nightmare.anm2", true, 100) --Plays the "nightmare.anm2" file
+ScreenAPI.PlayNightmare("gfx/workshop/nightmare.anm2", true) --Plays the "nightmare.anm2" file
 ```
 
 ***
