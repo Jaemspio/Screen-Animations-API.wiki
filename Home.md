@@ -3,5 +3,6 @@ This wiki is made to explain how to use Screen API, its capabilities, and its is
 * [Achievements](https://github.com/Jaemspio/Screen-Animations-API/wiki/Mod-Overview#achievements)
 * [Nightmares](https://github.com/Jaemspio/Screen-Animations-API/wiki/Mod-Overview#nightmares)
 * [Custom Animations](https://github.com/Jaemspio/Screen-Animations-API/wiki/Mod-Overview#custom-animations)
+* [Cutscenes](https://github.com/Jaemspio/Screen-Animations-API/wiki/Mod-Overview#cutscenes)
 * [Compatibility](https://github.com/Jaemspio/Screen-Animations-API/wiki/Compatibility)
 * [Enums](https://github.com/Jaemspio/Screen-Animations-API/wiki/Enums)
