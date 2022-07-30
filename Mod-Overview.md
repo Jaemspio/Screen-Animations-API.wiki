@@ -66,3 +66,11 @@ This is a simple example and it should be executed as part of a callback, not ju
 ```lua
 ScreenAPI.PlayCustomAnimation("gfx/ui/myCoolAnimation.anm2") --Play "myCoolAnimation.anm2" while pausing the game until it finishes
 ```
+
+***
+# Cutscenes
+Cutscenes behave similar to Custom Animations, but will automatically end the game when they're done. They also have the paper from the intro by default in the background. You can simply cover up the whole screen if you don't want the background.
+* `ScreenAPI.PlayCutscene(anm2, sound, canSkip)`
+* anm2 - The .anm2 file to play. Will be rendered to the center of the screen.
+* sound (optional) - The sound to be played during the animations. No other sounds can be played during the cutscene.
+* canSkip (optional) - If the player can skip the cutscene by pressing the space key. (true by default)
