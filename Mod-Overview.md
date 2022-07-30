@@ -41,7 +41,7 @@ Have you ever wanted to play the end of stage nightmare animation in the middle 
 1. `ScreenAPI.PlayNightmare(id, canSkip)`
 * id - The id of the nightmare to play. There are no enums for the nightmare animations because they don't have built-in names and I'm lazy.
 * canSkip (optional) - If set to true, the player can end the animation by press the space key. (true by default)
-2. `ScreenAPI.PlayNightmare(anm2, canSkip, frameCount)`
+2. `ScreenAPI.PlayNightmare(anm2, canSkip)`
 * anm2 - The root path to the .anm2 file to be played during the nightmare.
 * canSkip (optional) - If set to true, the player can end the animation by press the space key. (true by default)
 
