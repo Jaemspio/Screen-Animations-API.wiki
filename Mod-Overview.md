@@ -2,11 +2,12 @@
 You can simply play giantbooks with 'ScreenAPI.PlayGiantbook', which has 2 possible uses:
 1. `ScreenAPI.PlayGiantbook(id)`
 * id - The id of the giantbook to play. Enums can be found [here](https://github.com/Jaemspio/Screen-Animations-API/wiki/Enums#giantbooks).
-2. `ScreenAPI.PlayGiantbook(gfx, anim, player, config)`
+2. `ScreenAPI.PlayGiantbook(gfx, anim, player, config, layerData)`
 * gfx - The root path to the .png file to be played.
-* anim (optional) - The name of the animation to be played. ("appear" by default) Possible Values: "Appear", "Shake", "ShakeFire", and "Flip".
+* anim (optional) - The name of the animation to be played ("appear" by default). Possible Values: "Appear", "Shake", "ShakeFire", and "Flip".
 * player (optional) - The player to display the item/card above their head. This also requires the "config" field.
-* config (optional) - An item config entry for the card/item to be displayed by the player. (Example: `Isaac.GetItemConfig():GetCollectible(1)`, displays, "The Sad Onion")
+* config (optional) - An item config entry for the card/item to be displayed by the player (Example: lua`Isaac.GetItemConfig():GetCollectible(1)`, displays, "The Sad Onion").
+* layerData (optional) - A table containing the color of each animation layer. (Example: )
 
 ### Examples
 These are simple examples and are meant to be executed as part of a callback, not just floating around in your "main.lua" file.
