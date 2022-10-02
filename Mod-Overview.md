@@ -6,8 +6,8 @@ You can simply play giantbooks with 'ScreenAPI.PlayGiantbook', which has 2 possi
 * gfx - The root path to the .png file to be played.
 * anim (optional) - The name of the animation to be played ("appear" by default). Possible Values: "Appear", "Shake", "ShakeFire", and "Flip".
 * player (optional) - The player to display the item/card above their head. This also requires the "config" field.
-* config (optional) - An item config entry for the card/item to be displayed by the player (Example: `lua Isaac.GetItemConfig():GetCollectible(1)`, displays, "The Sad Onion").
-* layerData (optional) - A table containing the color of each animation layer. (Example: )
+* config (optional) - An item config entry for the card/item to be displayed by the player (Example: `Isaac.GetItemConfig():GetCollectible(1)`, displays, "The Sad Onion").
+* layerData (optional) - A table containing the color of each animation layer. (Example: `{poof = Color(0.5, 2, 0.5, 1, 0, 0, 0), bg = Color(2, 0.5, 0.5, 1, 0, 0, 0)}`)
 
 ### Examples
 These are simple examples and are meant to be executed as part of a callback, not just floating around in your "main.lua" file.
